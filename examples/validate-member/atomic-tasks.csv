@@ -1,0 +1,9 @@
+step,task_no,atomic_task,execution_method
+Validate Member,1,Extract member ID from the claim,RPA / data extraction
+Validate Member,2,Validate member ID format,Rule engine
+Validate Member,3,Check member eligibility,API call
+Validate Member,4,Retrieve plan details,API call
+Validate Member,5,Apply eligibility rules,Rule engine
+Validate Member,6,Handle an ineligible member,Exception rule
+Validate Member,7,Log the validation result,System log (automated)
+Validate Member,8,Route to the next step or to manual review,Workflow + human
