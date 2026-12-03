@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/evolviq-logo.png" width="120" alt="EvolvIQ logo"></p>
-
-<h1 align="center">Process Decomposition to Atomic Task™</h1>
+<p align="center"><img src="assets/pd-banner.svg" width="100%" alt="Process Decomposition to Atomic Task™, an EvolvIQ method for AI and RPA business analysts by Damilola M. Obembe"></p>
 
 <p align="center"><b>A method for business analysts on AI and RPA automation projects</b><br>
 by <a href="https://github.com/DamilolaMObembe">Damilola M. Obembe</a> · Process Automation Architect · Founder of EvolvIQ<br>
