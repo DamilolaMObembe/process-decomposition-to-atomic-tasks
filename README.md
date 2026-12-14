@@ -83,7 +83,6 @@ Notice that one "step" needs six different execution methods. Treating it as a s
 
 - ▶️ **YouTube:** [Why automation needs atomic tasks (1 minute)](https://youtube.com/shorts/5XyiANwD558) · [@DamilolaMObembe](https://www.youtube.com/@DamilolaMObembe)
 - ✍️ **Substack:** [Practical lessons for business analysts moving into AI automation](https://damilolamobembe.substack.com/about)
-- 🌐 **Website:** [damilolamobembe.github.io](https://damilolamobembe.github.io)
 - 💼 **LinkedIn:** [Damilola M. Obembe](https://www.linkedin.com/in/damilola-m-obembe/)
 - 📧 **Training and workshops:** contact@damilolamobembe.com
 
